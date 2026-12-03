@@ -13,5 +13,8 @@ Cada subpasta representa uma semana e contém atividades relacionadas aos conte�
 - **S09** — Pré-processamento de dados: ausentes e duplicatas, outliers e escalas, codificação e pipeline.
 - **S10** — Balanceamento de dados: diagnósticos, impacto no treinamento e técnicas de balanceamento.
 - **S11** — Estatística para ML: descritiva, distribuição de dados, correlação, variança e interpretação.
+- **S12** — Estatística para ML: impacto, erro e desempenho.
+- **S13** — Implementação de modelo básico
+
 
 **Observação:** As pastas são atualizadas conforme o avanço dos estudos e a realização de novos exercícios.
